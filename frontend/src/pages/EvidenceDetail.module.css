@@ -1,0 +1,148 @@
+.metaCard {
+    margin-bottom: 1.25rem;
+  }
+  
+  .metaGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+  
+  .metaItem {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+  
+  .metaLabel {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #666;
+  }
+  
+  .metaValue {
+    color: #e0e0ff;
+    font-size: 0.95rem;
+  }
+  
+  .section {
+    margin-bottom: 1.25rem;
+  }
+  
+  .sectionTitle {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #888;
+    margin-bottom: 1rem;
+  }
+  
+  .inlineForm {
+    display: flex;
+    gap: 1rem;
+    align-items: flex-end;
+  }
+  
+  .uploadForm {
+    margin-bottom: 1rem;
+  }
+  
+  .uploadRow {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+  }
+  
+  .fileInput {
+    color: #aaa;
+    font-size: 0.875rem;
+  }
+  
+  .hash {
+    font-size: 0.7rem;
+    color: #888;
+    word-break: break-all;
+    font-family: monospace;
+  }
+  
+  .fileActions {
+    display: flex;
+    gap: 0.5rem;
+  }
+  
+  .verifyPass {
+    background: #0a2a0a;
+    border: 1px solid #2a6a2a;
+    color: #66cc66;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+  
+  .verifyFail {
+    background: #2a0a0a;
+    border: 1px solid #6a2a2a;
+    color: #cc6666;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+  
+  .successMsg {
+    background: #0a2a0a;
+    border: 1px solid #2a6a2a;
+    color: #66cc66;
+    padding: 0.65rem 1rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Log */
+  .logList {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .logEntry {
+    border-left: 3px solid #2d2d5e;
+    padding: 0.65rem 1rem;
+    background: #13132a;
+    border-radius: 0 4px 4px 0;
+  }
+  
+  .logMeta {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-bottom: 0.25rem;
+  }
+  
+  .logAction {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: #a0a0ff;
+    text-transform: uppercase;
+  }
+  
+  .logUser {
+    font-size: 0.85rem;
+    color: #ccc;
+  }
+  
+  .logTime {
+    font-size: 0.78rem;
+    color: #555;
+    margin-left: auto;
+  }
+  
+  .logRemarks {
+    font-size: 0.82rem;
+    color: #777;
+    font-family: monospace;
+    word-break: break-all;
+  }

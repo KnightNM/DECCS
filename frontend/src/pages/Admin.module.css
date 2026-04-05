@@ -1,0 +1,33 @@
+.formCard {
+    margin-bottom: 1.5rem;
+  }
+  
+  .formTitle {
+    color: #a0a0ff;
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 1.5rem;
+  }
+  
+  .tableTitle {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #888;
+    margin-bottom: 1rem;
+  }
+  
+  .successMsg {
+    background: #0a2a0a;
+    border: 1px solid #2a6a2a;
+    color: #66cc66;
+    padding: 0.65rem 1rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+  }

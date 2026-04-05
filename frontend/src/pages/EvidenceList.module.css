@@ -1,0 +1,26 @@
+.formCard {
+    margin-bottom: 1.5rem;
+  }
+  
+  .formTitle {
+    color: #a0a0ff;
+    font-size: 1rem;
+    margin-bottom: 1.25rem;
+  }
+  
+  .formActions {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+  
+  .desc {
+    max-width: 260px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  
+  .none {
+    color: #444;
+  }

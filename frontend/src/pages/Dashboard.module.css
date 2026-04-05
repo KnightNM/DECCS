@@ -1,0 +1,92 @@
+.statsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .statCard {
+    text-align: center;
+    padding: 1.5rem;
+  }
+  
+  .statCard.alert {
+    border-color: #5a4a00;
+  }
+  
+  .statValue {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #a0a0ff;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  
+  .statCard.alert .statValue {
+    color: #cccc44;
+  }
+  
+  .statLabel {
+    font-size: 0.8rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .recentSection {
+    margin-bottom: 1.5rem;
+  }
+  
+  .sectionTitle {
+    color: #aaa;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 1rem;
+  }
+  
+  .viewLink {
+    color: #6666ff;
+    text-decoration: none;
+    font-size: 0.85rem;
+  }
+  
+  .viewLink:hover {
+    color: #9999ff;
+  }
+  
+  .quickActions {
+    margin-top: 1.5rem;
+  }
+  
+  .actionGrid {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  
+  .actionCard {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background: #1a1a2e;
+    border: 1px solid #2d2d5e;
+    border-radius: 8px;
+    padding: 1.25rem 1.75rem;
+    text-decoration: none;
+    color: #ccc;
+    font-size: 0.9rem;
+    transition: all 0.2s;
+    min-width: 120px;
+  }
+  
+  .actionCard:hover {
+    border-color: #5555cc;
+    color: #fff;
+    background: #1e1e3e;
+  }
+  
+  .actionIcon {
+    font-size: 1.5rem;
+  }

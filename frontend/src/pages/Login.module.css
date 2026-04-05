@@ -1,0 +1,99 @@
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #0f0f1a;
+  }
+  
+  .card {
+    background: #1a1a2e;
+    border: 1px solid #2d2d5e;
+    border-radius: 8px;
+    padding: 2.5rem;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+  
+  .header {
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+  
+  .header h1 {
+    color: #e0e0ff;
+    font-size: 2rem;
+    margin: 0 0 0.25rem;
+    letter-spacing: 0.1em;
+  }
+  
+  .header p {
+    color: #888;
+    font-size: 0.85rem;
+    margin: 0;
+  }
+  
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+  
+  .field label {
+    color: #aaa;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .field input {
+    background: #0f0f1a;
+    border: 1px solid #2d2d5e;
+    border-radius: 4px;
+    padding: 0.65rem 0.85rem;
+    color: #e0e0ff;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+  
+  .field input:focus {
+    border-color: #5555cc;
+  }
+  
+  .btn {
+    margin-top: 0.5rem;
+    padding: 0.75rem;
+    background: #3333aa;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .btn:hover:not(:disabled) {
+    background: #4444cc;
+  }
+  
+  .btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+  
+  .error {
+    background: #3a1a1a;
+    border: 1px solid #cc3333;
+    color: #ff6666;
+    padding: 0.65rem 0.85rem;
+    border-radius: 4px;
+    font-size: 0.875rem;
+  }
